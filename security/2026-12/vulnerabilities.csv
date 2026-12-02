@@ -1,0 +1,62 @@
+severity,package,version,advisory,fixed_in,summary,url,aliases
+CRITICAL,cross-spawn,7.0.6,GHSA-ghv9-86vm-4v8m,7.1.0 | 6.0.7,cross-spawn: Command injection on Windows when spawning batch files,https://osv.dev/GHSA-ghv9-86vm-4v8m,CVE-2026-137199
+CRITICAL,websocket-driver,0.7.5,GHSA-v36f-rjg3-3v46,0.8.0,websocket-driver: Message corruption and denial of service triggered by crafted client message,https://osv.dev/GHSA-v36f-rjg3-3v46,CVE-2026-140004
+HIGH,extract-zip,2.0.1,GHSA-7pqw-9j4j-h8q3,,extract-zip allows arbitrary file writes through symlink archive entries,https://osv.dev/GHSA-7pqw-9j4j-h8q3,CVE-2026-19693
+HIGH,extract-zip,2.0.1,GHSA-jmr9-qjv8-65gv,,extract-zip unvalidated symlink path traversal,https://osv.dev/GHSA-jmr9-qjv8-65gv,CVE-2026-56876
+HIGH,http-proxy-middleware,2.0.9,GHSA-hvp5-3mrg-q5hg,2.0.12 | 3.0.11 | 4.2.2,http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (w,https://osv.dev/GHSA-hvp5-3mrg-q5hg,CVE-2026-140102
+HIGH,tar,7.5.24,GHSA-25mm-r35j-6hgm,8.0.0,node-tar UnpackSync never completes sync-stream extraction after any failing entry (PEND/UNPEND imbalance),https://osv.dev/GHSA-25mm-r35j-6hgm,CVE-2026-140252
+HIGH,websocket-driver,0.7.5,GHSA-7487-9gcw-9w8w,0.8.1,websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames,https://osv.dev/GHSA-7487-9gcw-9w8w,CVE-2026-140001
+HIGH,websocket-driver,0.7.5,GHSA-9g4r-f5gq-qjrr,0.8.0,websocket-driver: Denial of service triggered by client sending a single pong frame,https://osv.dev/GHSA-9g4r-f5gq-qjrr,CVE-2026-140005
+HIGH,websocket-driver,0.7.5,GHSA-c4gv-fww2-jp3r,0.8.0,websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header,https://osv.dev/GHSA-c4gv-fww2-jp3r,CVE-2026-140003
+HIGH,websocket-driver,0.7.5,GHSA-v674-7268-hvqh,0.8.1,websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed,https://osv.dev/GHSA-v674-7268-hvqh,CVE-2026-140002
+MODERATE,@humanfs/node,0.16.6,GHSA-p498-v437-472g,0.16.8,humanfs: Recursive copy follows symlinked files and copies data from outside the source tree,https://osv.dev/GHSA-p498-v437-472g,
+MODERATE,ajv,6.12.6 | 8.16.0,GHSA-2g4f-4pwh-qvx6,8.18.0 | 6.14.0,ajv has ReDoS when using `$data` option,https://osv.dev/GHSA-2g4f-4pwh-qvx6,CVE-2025-69873
+MODERATE,dompurify,3.1.7,GHSA-39q2-94rc-95cp,3.4.0,DOMPurify's ADD_TAGS function form bypasses FORBID_TAGS due to short-circuit evaluation,https://osv.dev/GHSA-39q2-94rc-95cp,CVE-2026-65903
+MODERATE,dompurify,3.1.7 | 3.4.0,GHSA-55q2-fjhq-7xh7,3.4.13,"DOMPurify: IN_PLACE hook removal leaves a detached subtree executable, causing XSS",https://osv.dev/GHSA-55q2-fjhq-7xh7,CVE-2026-75838
+MODERATE,dompurify,3.1.7 | 3.4.0,GHSA-76mc-f452-cxcm,3.4.7,DOMPurify: Hook mutation of `data.allowedTags` / `data.allowedAttributes` permanently pollutes `DEFAULT_ALLOWED_TAGS` / `DEFAULT_ALLOWED_ATT,https://osv.dev/GHSA-76mc-f452-cxcm,CVE-2026-65902
+MODERATE,dompurify,3.1.7,GHSA-cj63-jhhr-wcxv,3.3.2,DOMPurify USE_PROFILES prototype pollution allows event handlers,https://osv.dev/GHSA-cj63-jhhr-wcxv,CVE-2026-65913
+MODERATE,dompurify,3.1.7,GHSA-cjmm-f4jc-qw8r,3.3.2,DOMPurify ADD_ATTR predicate skips URI validation,https://osv.dev/GHSA-cjmm-f4jc-qw8r,CVE-2026-65912
+MODERATE,dompurify,3.1.7 | 3.4.0,GHSA-cmwh-pvxp-8882,3.4.11,DOMPurify: Permanent `ALLOWED_ATTR` pollution via `setConfig()` bypassing the hook clone-guard (incomplete fix of the 3.4.7 hook-pollution p,https://osv.dev/GHSA-cmwh-pvxp-8882,CVE-2026-65898
+MODERATE,dompurify,3.1.7,GHSA-crv5-9vww-q3g8,3.4.0,DOMPurify has a SAFE_FOR_TEMPLATES bypass in RETURN_DOM mode,https://osv.dev/GHSA-crv5-9vww-q3g8,CVE-2026-41239
+MODERATE,dompurify,3.1.7,GHSA-h7mw-gpvr-xq4m,3.4.0,DOMPurify: FORBID_TAGS bypassed by function-based ADD_TAGS predicate (asymmetry with FORBID_ATTR fix),https://osv.dev/GHSA-h7mw-gpvr-xq4m,CVE-2026-41240
+MODERATE,dompurify,3.1.7,GHSA-h8r8-wccr-v5f2,3.3.2,DOMPurify is vulnerable to mutation-XSS via Re-Contextualization,https://osv.dev/GHSA-h8r8-wccr-v5f2,CVE-2026-65914
+MODERATE,dompurify,3.1.7 | 3.4.0,GHSA-hpcv-96wg-7vj8,3.4.6,DOMPurify: Cross-realm IN_PLACE sanitization leaves executable markup intact via realm-bound `instanceof` checks,https://osv.dev/GHSA-hpcv-96wg-7vj8,CVE-2026-49458
+MODERATE,dompurify,3.1.7 | 3.4.0,GHSA-r47g-fvhr-h676,3.4.6,"DOMPurify: IN_PLACE mode preserves attributes of a clobbered root element, allowing XSS via attacker-controlled root DOM",https://osv.dev/GHSA-r47g-fvhr-h676,CVE-2026-49459
+MODERATE,dompurify,3.1.7 | 3.4.0,GHSA-rp9w-3fw7-7cwq,3.4.7,DOMPurify IN_PLACE Sanitization Bypass via Attached Shadow Root Inside <template>.content,https://osv.dev/GHSA-rp9w-3fw7-7cwq,CVE-2026-49978
+MODERATE,dompurify,3.1.7,GHSA-v2wj-7wpq-c8vv,3.3.2 | 2.5.9,DOMPurify contains a Cross-site Scripting vulnerability,https://osv.dev/GHSA-v2wj-7wpq-c8vv,CVE-2026-0540
+MODERATE,dompurify,3.1.7,GHSA-v8jm-5vwx-cfxm,3.2.7,DOMPurify contains a Cross-site Scripting vulnerability,https://osv.dev/GHSA-v8jm-5vwx-cfxm,CVE-2025-15599
+MODERATE,dompurify,3.1.7,GHSA-v9jr-rg53-9pgp,3.4.0,DOMPurify: Prototype Pollution to XSS Bypass via CUSTOM_ELEMENT_HANDLING Fallback,https://osv.dev/GHSA-v9jr-rg53-9pgp,CVE-2026-41238
+MODERATE,dompurify,3.1.7,GHSA-vhxf-7vqr-mrjg,3.2.4,DOMPurify allows Cross-site Scripting (XSS),https://osv.dev/GHSA-vhxf-7vqr-mrjg,CVE-2025-26791
+MODERATE,elliptic,6.6.1,GHSA-848j-6mx2-7j84,,Elliptic Uses a Cryptographic Primitive with a Risky Implementation,https://osv.dev/GHSA-848j-6mx2-7j84,CVE-2025-14505
+MODERATE,fast-xml-parser,5.6.0,GHSA-7cfw-w2rf-f3jc,5.12.1,"fast-xml-parser: Quadratic-time (ReDoS-class) denial of service in XMLValidator attribute scanner, default options",https://osv.dev/GHSA-7cfw-w2rf-f3jc,CVE-2026-141469
+MODERATE,fast-xml-parser,5.6.0,GHSA-gh4j-gqv2-49f6,5.7.0 | 4.5.7,fast-xml-parser XMLBuilder: XML Comment and CDATA Injection via Unescaped Delimiters,https://osv.dev/GHSA-gh4j-gqv2-49f6,CVE-2026-41650
+MODERATE,glob,10.5.0,GHSA-3g3m-2fjr-6pw4,14.0.2 | 13.0.7,Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal,https://osv.dev/GHSA-3g3m-2fjr-6pw4,CVE-2026-118773
+MODERATE,http-proxy-middleware,2.0.9,GHSA-64mm-vxmg-q3vj,3.0.6 | 4.1.0 | 2.0.10,http-proxy-middleware `router` host+path substring matching allows Host-header-driven backend routing bypass,https://osv.dev/GHSA-64mm-vxmg-q3vj,CVE-2026-55602
+MODERATE,http-proxy-middleware,2.0.9,GHSA-vp89-2qrg-8fwc,4.2.1 | 3.0.10 | 2.0.11,http-proxy-middleware smuggles a second request when fixRequestBody runs before body arrival,https://osv.dev/GHSA-vp89-2qrg-8fwc,CVE-2026-140103
+MODERATE,i18next,24.2.3,GHSA-6jcc-5g8w-32mx,26.3.4,"i18next deepExtend recurses into inherited built-ins, allowing corruption of shared built-in objects (DoS)",https://osv.dev/GHSA-6jcc-5g8w-32mx,CVE-2026-63402
+MODERATE,minimatch,10.2.6 | 9.0.9,GHSA-c859-jr93-m5j4,11.0.8,minimatch: minimatch.escape() output matches more or less than the literal input,https://osv.dev/GHSA-c859-jr93-m5j4,CVE-2026-140006
+MODERATE,minimatch,10.2.6 | 9.0.9,GHSA-g3hv-75wg-m249,11.0.1,minimatch has potential denial of service via globparts amplification,https://osv.dev/GHSA-g3hv-75wg-m249,CVE-2026-118764
+MODERATE,pbkdf2,3.1.6,GHSA-477h-4r7f-fvrx,3.1.7,"pbkdf2 rehashes long passwords on every iteration, enabling denial of service",https://osv.dev/GHSA-477h-4r7f-fvrx,CVE-2026-102414
+MODERATE,postcss-selector-parser,6.1.2,GHSA-rj75-hqrm-r3gf,7.1.6 | 6.1.5,PostCSS: Quadratic complexity in flat selector parsing allows CPU exhaustion,https://osv.dev/GHSA-rj75-hqrm-r3gf,CVE-2026-104844
+MODERATE,postcss-selector-parser,6.1.2,GHSA-w9m9-85wc-3x92,6.1.3 | 7.1.3,postcss-selector-parser allows denial of service through uncontrolled AST recursion,https://osv.dev/GHSA-w9m9-85wc-3x92,CVE-2026-9358
+MODERATE,qs,6.13.0,GHSA-4mjr-xmp4-gh2g,6.16.0,qs: Denial of Service via Attacker Controlled isBuffer,https://osv.dev/GHSA-4mjr-xmp4-gh2g,CVE-2026-82417
+MODERATE,qs,6.13.0,GHSA-6pq8-jhm2-2vcw,6.16.1,qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS),https://osv.dev/GHSA-6pq8-jhm2-2vcw,CVE-2026-110816
+MODERATE,qs,6.13.0,GHSA-6rw7-vpxm-498p,6.14.1,qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion,https://osv.dev/GHSA-6rw7-vpxm-498p,CVE-2025-15284
+MODERATE,qs,6.13.0,GHSA-q8mj-m7cp-5q26,6.15.2,qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnl,https://osv.dev/GHSA-q8mj-m7cp-5q26,CVE-2026-8723
+MODERATE,terser,5.31.1,GHSA-6jpm-p5cq-9q44,4.8.2 | 5.51.3,"Terser: Input sourcemap sourcesContent leaks, revealing input source code",https://osv.dev/GHSA-6jpm-p5cq-9q44,CVE-2026-140012
+MODERATE,webpack-dev-server,5.2.2,GHSA-79cf-xcqc-c78w,5.2.4,webpack-dev-server vulnerable to cross-origin source code exposure on non-HTTPS origins,https://osv.dev/GHSA-79cf-xcqc-c78w,CVE-2026-6402
+MODERATE,webpack-dev-server,5.2.2,GHSA-f5vj-f2hx-8m93,5.2.6,webpack-dev-server vulnerable to cross-site request forgery via internal developer endpoints,https://osv.dev/GHSA-f5vj-f2hx-8m93,CVE-2026-14620
+MODERATE,webpack-dev-server,5.2.2,GHSA-m28w-2pqf-7qgj,5.2.6,webpack-dev-server vulnerable to denial of service via a malformed Host or Origin header,https://osv.dev/GHSA-m28w-2pqf-7qgj,CVE-2026-14631
+MODERATE,webpack-dev-server,5.2.2,GHSA-mx8g-39q3-5c79,5.2.5,webpack-dev-server vulnerable to HMR WebSocket interception via permissive user proxies,https://osv.dev/GHSA-mx8g-39q3-5c79,CVE-2026-9595
+LOW,@babel/core,7.28.0,GHSA-4x5r-pxfx-6jf8,8.0.0-rc.6 | 7.29.6,@babel/core: Arbitrary File Read via sourceMappingURL Comment,https://osv.dev/GHSA-4x5r-pxfx-6jf8,CVE-2026-49356
+LOW,dompurify,3.1.7 | 3.4.0,GHSA-6688-9rhm-gjv2,3.4.16,DOMPurify: IN_PLACE returns a force-removed rawtext root whose text carries attacker markup — pure HTML reparse executes,https://osv.dev/GHSA-6688-9rhm-gjv2,CVE-2026-109345
+LOW,dompurify,3.1.7 | 3.4.0,GHSA-c2j3-45gr-mqc4,3.4.12,DOMPurify: `CUSTOM_ELEMENT_HANDLING` bypasses `afterSanitizeElements` for allowed custom elements.,https://osv.dev/GHSA-c2j3-45gr-mqc4,CVE-2026-66010
+LOW,dompurify,3.1.7 | 3.4.0,GHSA-c6gr-qvv4-5v3f,3.4.17,DOMPurify: SMIL attributeName=href guard is skipped when PARSER_MEDIA_TYPE is application/xhtml+xml,https://osv.dev/GHSA-c6gr-qvv4-5v3f,CVE-2026-116802
+LOW,dompurify,3.1.7 | 3.4.0,GHSA-gvmj-g25r-r7wr,3.4.8,DOMPurify: SAFE_FOR_TEMPLATES bypass - template expressions survive sanitization inside <template> content when using DOM output modes,https://osv.dev/GHSA-gvmj-g25r-r7wr,CVE-2026-65900
+LOW,dompurify,3.1.7 | 3.4.0,GHSA-mrv2-3pqr-j5jr,3.4.17,DOMPurify IN_PLACE: hook that removes a parent or sibling leaves the detached subtree's event handlers armed (incomplete fix for GHSA-p98j-9,https://osv.dev/GHSA-mrv2-3pqr-j5jr,CVE-2026-116803
+LOW,dompurify,3.1.7 | 3.4.0,GHSA-vxr8-fq34-vvx9,3.4.9,DOMPurify: Trusted Types policy survives `clearConfig()` and can poison later `RETURN_TRUSTED_TYPE` output,https://osv.dev/GHSA-vxr8-fq34-vvx9,CVE-2026-65899
+LOW,dompurify,3.1.7 | 3.4.0,GHSA-x4vx-rjvf-j5p4,,"DOMPurify: `IN_PLACE` mode trusts attacker-controlled `nodeName` on live non-form nodes, allowing script retention and XSS via attacker-supp",https://osv.dev/GHSA-x4vx-rjvf-j5p4,CVE-2026-65901
+LOW,fast-xml-parser,5.6.0,GHSA-474x-hrwr-fgx4,5.12.0,fast-xml-parser: Quadratic CPU consumption scanning unterminated stop-node tags,https://osv.dev/GHSA-474x-hrwr-fgx4,CVE-2026-126066
+LOW,qs,6.13.0,GHSA-w7fw-mjwx-w883,6.14.2,qs's arrayLimit bypass in comma parsing allows denial of service,https://osv.dev/GHSA-w7fw-mjwx-w883,CVE-2026-2391
+LOW,webpack,5.97.1,GHSA-38r7-794h-5758,5.104.0,webpack buildHttp HttpUriPlugin allowedUris bypass via HTTP redirects → SSRF + cache persistence,https://osv.dev/GHSA-38r7-794h-5758,CVE-2025-68157
+LOW,webpack,5.97.1,GHSA-8fgc-7cc6-rx7x,5.104.1,webpack buildHttp: allowedUris allow-list bypass via URL userinfo (@) leading to build-time SSRF behavior,https://osv.dev/GHSA-8fgc-7cc6-rx7x,CVE-2025-68458
